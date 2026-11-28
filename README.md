@@ -3,7 +3,7 @@
 A pre-launch security scan for apps built with AI tools (Lovable, Bolt, v0, Cursor, Claude Code). One file, no dependencies, runs on your own project folder.
 
 ```
-npx shipshield .            # once published to npm
+npx @codedata5/shipshield .   # scan the current folder (or install it: npm i -g @codedata5/shipshield, then run shipshield .)
 node shipshield.mjs ./my-app --out report.md
 ```
 
