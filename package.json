@@ -1,0 +1,41 @@
+{
+  "name": "shipshield",
+  "version": "0.1.0",
+  "description": "Pre-launch security scan for AI-built apps: leaked keys, Supabase RLS gaps, open Firebase rules, unverified Stripe webhooks.",
+  "type": "module",
+  "bin": {
+    "shipshield": "shipshield.mjs"
+  },
+  "files": [
+    "shipshield.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "security",
+    "supabase",
+    "firebase",
+    "stripe",
+    "secrets",
+    "vibe-coding",
+    "lovable",
+    "bolt",
+    "cursor",
+    "scanner"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ceocodedata-creator/shipshield.git"
+  },
+  "homepage": "https://github.com/ceocodedata-creator/shipshield#readme",
+  "bugs": {
+    "url": "https://github.com/ceocodedata-creator/shipshield/issues"
+  }
+}
