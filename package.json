@@ -1,5 +1,5 @@
 {
-  "name": "shipshield",
+  "name": "@codedata5/shipshield",
   "version": "0.1.0",
   "description": "Pre-launch security scan for AI-built apps: leaked keys, Supabase RLS gaps, open Firebase rules, unverified Stripe webhooks.",
   "type": "module",
@@ -37,5 +37,8 @@
   "homepage": "https://github.com/ceocodedata-creator/shipshield#readme",
   "bugs": {
     "url": "https://github.com/ceocodedata-creator/shipshield/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
