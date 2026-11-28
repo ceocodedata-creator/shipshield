@@ -31,4 +31,4 @@ Licence: MIT.
 
 **Ignoring findings:** add a `.shipshieldignore` file with one path prefix per line (e.g. `test/fixtures/`), or put `shipshield-ignore` in a comment on the flagged line.
 
-Repo: https://github.com/ceocodedata-creator/shipshield
+Repo: https://github.com/ceocodedata-creator/shipshield · npm: https://www.npmjs.com/package/@codedata5/shipshield
